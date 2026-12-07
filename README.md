@@ -1,6 +1,6 @@
 # CarbonGraph
 
-CarbonGraph draws a pannable node canvas: cards, flow blocks, ports, breadcrumbs, and the edges between them. It is a sister project to [CarbonUI](https://github.com/lejio/carbon-ui), which is a sister project to [Carbonide](https://github.com/lejio/carbonide). It does not depend on either of them.
+CarbonGraph draws a pannable node canvas: cards, flow blocks, ports, breadcrumbs, and the edges between them. It is a sister project to [CarbonUI](https://github.com/lejio/carbon-ui), which is a sister project to [Carbonide](https://github.com/carbon-ide/carbonide). It does not depend on either of them.
 
 Colors match CarbonUI's graphite and docs themes, including the flow-role palette used for `if`, `loop`, and `return` blocks. The theme lives in this crate so the canvas can be styled on its own.
 
